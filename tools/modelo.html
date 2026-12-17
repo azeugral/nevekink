@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nevekink | Tatuador geek e lettering em Belo Horizonte</title>
+<meta name="description" content="Nevekink tatua anime, games e lettering na Jacks Tattoo Studio, em Lourdes, Belo Horizonte. Escolha um flash disponível ou mande a sua ideia.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#030407">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch.png">
+<meta property="og:title" content="Nevekink | Tatuador em BH">
+<meta property="og:description" content="Geek, lettering e flashes exclusivos. Belo Horizonte, MG.">
+<meta property="og:image" content="https://azeugral.github.io/nevekink/assets/img/og.jpg?v=1">
+<meta property="og:url" content="https://azeugral.github.io/nevekink/">
+<meta property="og:type" content="website">
+<link rel="preload" href="assets/fonts/dela.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/img/logo-hero.webp?v=1" fetchpriority="high">
+<link rel="stylesheet" href="assets/css/site.css?v={{V}}">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="raio" viewBox="0 0 100 100"><path d="M58 2 14 58h26L30 98l50-60H52L70 2Z"/></symbol></svg>
+<a class="saltar" href="#flash">Pular para os flashes</a>
+
+<header class="topo" id="topo">
+  <div class="topo-in">
+    <nav aria-label="Principal, esquerda"><a href="#flash">Flash</a><a href="#trabalhos">Trabalhos</a><a href="#lettering">Lettering</a></nav>
+    <button class="menu-bt" id="abrirMenu" aria-expanded="false" aria-controls="gaveta">Menu</button>
+    <a class="marca" href="#inicio" aria-label="Voltar ao início"><svg aria-hidden="true"><use href="#raio"/></svg></a>
+    <nav class="dir" aria-label="Principal, direita"><a href="#sobre">Sobre</a><a href="#estudio">Estúdio</a><a href="#marcar">Orçamento</a></nav>
+    <a class="orc-bt" href="#marcar">Orçamento</a>
+  </div>
+</header>
+
+<div class="gaveta" id="gaveta" hidden>
+  <button class="fechar" id="fecharMenu">Fechar</button>
+  <a href="#flash">Flash</a><a href="#trabalhos">Trabalhos</a><a href="#lettering">Lettering</a><a href="#sobre">Sobre</a><a href="#marcar">Orçamento</a><a href="#estudio">Estúdio</a>
+</div>
+
+<main>
+<section class="hero" id="inicio" aria-label="Nevekink">
+  <div class="poster" id="heroPoster"></div>
+  <canvas id="heroCanvas" aria-hidden="true"></canvas>
+  <div class="hero-base">
+    <p class="lema"><span>GEEK</span><span>ANIME</span><span>GAMES</span></p>
+    <div class="hero-c">
+      <h1><img id="heroLogo" src="assets/img/logo-hero.webp?v=1" width="1662" height="530" alt="Nevekink" decoding="async" fetchpriority="high"></h1>
+      <p class="assina">TATTOO EM BELO HORIZONTE</p>
+      <div class="hero-bts"><a class="bt" href="#marcar">Pedir orçamento</a><a class="bt fio" href="#flash">Ver flashes</a></div>
+    </div>
+    <p class="lema d"><span>LETTERING</span><span>FLASH</span><span>AUTORAL</span></p>
+  </div>
+</section>
+
+<div class="faixa" aria-hidden="true"><div class="faixa-t">{{FAIXA}}</div></div>
+
+<section class="papel sec" id="flash">
+  <div class="quadro">
+    <div class="cab" data-rv>
+      <p class="jp" lang="ja" aria-hidden="true">稲妻</p>
+      <h2>Flash disponível</h2>
+      <p>{{NF}} desenhos prontos para a pele. Cada um é tatuado uma vez só: escolheu, é seu.</p>
+      <p class="promo"><svg aria-hidden="true"><use href="#raio"/></svg><b>40% OFF até o fim do ano</b></p>
+    </div>
+    <div class="filtros oito" role="group" aria-label="Filtrar flashes" id="fFlash">{{FFILT}}</div>
+    <div class="flashes" id="flashes">{{FLASH}}</div>
+    <div class="mais"><button class="bt preto" id="maisFlash">Ver todos os flashes</button></div>
+  </div>
+</section>
+
+<span class="corte papel-em-cima" aria-hidden="true"></span>
+<section class="sec" id="trabalhos">
+  <div class="quadro">
+    <div class="cab" data-rv>
+      <p class="jp" lang="ja" aria-hidden="true">作品</p>
+      <h2>Trabalhos</h2>
+      <p>Anime, games e letra na pele, mais os estudos que vêm antes.</p>
+    </div>
+    <div class="filtros quatro" role="group" aria-label="Filtrar trabalhos" id="fTrab">{{FILTROS}}</div>
+    <div class="grade" id="grade">{{CARDS}}</div>
+  </div>
+</section>
+
+<span class="corte azul" aria-hidden="true"></span>
+<section class="sec azulao" id="lettering">
+  <div class="quadro">
+    <div class="cab" data-rv>
+      <p class="jp" lang="ja" aria-hidden="true">文字</p>
+      <h2>Lettering à mão</h2>
+      <p>Desenhados por ele na caneta. Toque em um para pedir a sua palavra nessa letra.</p>
+    </div>
+    <div class="letras">{{LETRAS}}</div>
+  </div>
+</section>
+<span class="corte azul baixo" aria-hidden="true"></span>
+
+<section class="sec" id="decalque">
+  <div class="quadro">
+    <div class="cab" data-rv>
+      <p class="jp" lang="ja" aria-hidden="true">下絵</p>
+      <h2>Do decalque ao preto</h2>
+      <p>A mesma pele antes e depois da sessão. Arraste para comparar.</p>
+    </div>
+    <div class="palco">
+      <div class="comp" id="comp">
+        <img id="compB" src="assets/img/deca/quebra-pronta.webp" alt="Tatuagem pronta" draggable="false">
+        <div class="pele-c"><img id="compA" src="assets/img/deca/quebra-decalque.webp" alt="Decalque na pele antes da tatuagem" draggable="false"></div>
+        <i class="fio"></i><i class="pega" aria-hidden="true"><svg><use href="#raio"/></svg></i>
+        <span class="rot a">Decalque</span><span class="rot b">Pronta</span>
+        <input type="range" min="0" max="100" value="50" aria-label="Comparar decalque e tatuagem pronta" id="compR">
+      </div>
+      <div class="escolhe" role="group" aria-label="Escolher tatuagem"><button data-n="quebra" aria-pressed="true">Quebra-cabeça</button><button data-n="fucklove" aria-pressed="false">Lettering</button></div>
+    </div>
+    <div class="reels">{{REELS}}</div>
+  </div>
+</section>
+
+<span class="corte papel" aria-hidden="true"></span>
+<section class="papel sec" id="evolucao">
+  <div class="quadro">
+    <div class="cab" data-rv>
+      <p class="jp" lang="ja" aria-hidden="true">成長</p>
+      <h2>Arco de evolução</h2>
+      <p>Da primeira pele ao flash próprio, nas palavras dele. Leia da direita para a esquerda, como no mangá.</p>
+    </div>
+    <div class="pista">{{ARCO}}</div>
+  </div>
+</section>
+
+<span class="corte papel-em-cima" aria-hidden="true"></span>
+<section class="sec sobre" id="sobre">
+  <div class="duo">
+    <div class="ret" data-rv><div class="ft"><img src="assets/img/retrato.webp" alt="Nevekink tatuando na Jacks Tattoo Studio, retrato em retícula de mangá" width="1400" height="1707"></div></div>
+    <div class="tex" data-rv>
+      <p class="jp" lang="ja" aria-hidden="true">人物</p>
+      <h2>Quem segura a máquina</h2>
+      <p>Nevekink é tatuador e ilustrador em Belo Horizonte e está se especializando em geek e lettering. Atende na Jacks Tattoo Studio.</p>
+      <p>Fez a primeira tatuagem em pele humana em setembro de 2025, com Mássimo de professor. De lá para cá, desenha os próprios flashes e leva para a pele Dragon Ball, Naruto, Jujutsu Kaisen, One Piece e Pokémon.</p>
+      <div class="cartaz"><i></i>
+        <blockquote>Tô doido pra montar um portfólio cheio de tattoos de Dragon Ball.</blockquote>
+        <cite>Nevekink, outubro de 2026</cite>
+      </div>
+    </div>
+  </div>
+</section>
+
+<span class="corte azul" aria-hidden="true"></span>
+<section class="sec azulao orc" id="marcar">
+  <div class="cab" data-rv>
+    <p class="jp" lang="ja" aria-hidden="true">予約</p>
+    <h2>Peça seu orçamento</h2>
+    <p>Responda o que souber. A mensagem chega pronta para ele.</p>
+  </div>
+  <ol class="passos">
+    <li data-rv><h3>Escolha</h3><p>Um flash disponível ou uma ideia sua.</p></li>
+    <li data-rv><h3>Conte</h3><p>Local do corpo, tamanho e referência.</p></li>
+    <li data-rv><h3>Envie</h3><p>O pedido já sai escrito, é só colar.</p></li>
+    <li data-rv><h3>Marque</h3><p>Ele responde com valor e data.</p></li>
+  </ol>
+  <form class="form" id="form" novalidate><i class="cantos"></i>
+    <div class="campos">
+      <div class="campo lg"><label for="fNome">Seu nome</label><input id="fNome" name="nome" autocomplete="name" required></div>
+      <fieldset class="campo lg"><legend>Tema</legend><div class="chips">
+        <label><input type="radio" name="tema" value="Flash disponível"><span>Flash disponível</span></label>
+        <label><input type="radio" name="tema" value="Anime"><span>Anime</span></label>
+        <label><input type="radio" name="tema" value="Games e Pokémon"><span>Games e Pokémon</span></label>
+        <label><input type="radio" name="tema" value="Cartoon"><span>Cartoon</span></label>
+        <label><input type="radio" name="tema" value="Lettering"><span>Lettering</span></label>
+        <label><input type="radio" name="tema" value="Outra ideia"><span>Outra ideia</span></label></div></fieldset>
+      <div class="campo"><label for="fLocal">Local do corpo</label><select id="fLocal"><option value="">Ainda não sei</option><option>Antebraço</option><option>Braço</option><option>Ombro</option><option>Mão</option><option>Peito</option><option>Costas</option><option>Costela</option><option>Coxa</option><option>Panturrilha</option><option>Outro local</option></select></div>
+      <div class="campo"><label for="fTam">Tamanho</label><select id="fTam"><option value="">Ainda não sei</option><option>Até 10 cm</option><option>Médio, 10 a 20 cm</option><option>Grande, acima de 20 cm</option><option>Fechamento</option></select></div>
+      <div class="campo lg"><label for="fIdeia">Conte a sua ideia</label><textarea id="fIdeia" placeholder="Personagem, cena, palavra, código do flash"></textarea></div>
+      <div class="campo"><label for="fDisp">Disponibilidade</label><select id="fDisp"><option value="">A combinar</option><option>Manhã</option><option>Tarde</option><option>Noite</option><option>Fim de semana</option></select></div>
+      <div class="campo"><label for="fPrim">Primeira tatuagem?</label><select id="fPrim"><option value="">Prefiro não dizer</option><option>Sim, é a primeira</option><option>Não, já tenho outras</option></select></div>
+    </div>
+    <p class="erro" id="fErro" role="alert" hidden></p>
+    <button class="bt preto" type="submit" id="fEnvia">Copiar e abrir o Direct</button>
+    <p class="nota" id="fNota" role="status">A mensagem é copiada e o Direct dele abre. É só colar e enviar.</p>
+  </form>
+</section>
+<span class="corte azul baixo" aria-hidden="true"></span>
+
+<section class="sec" id="estudio">
+  <div class="duo">
+    <div class="end" data-rv>
+      <p class="jp" lang="ja" aria-hidden="true">場所</p>
+      <h2>Jacks Tattoo Studio</h2>
+      <address>Rua Alvarenga Peixoto, 695, loja 4<br>Lourdes, Belo Horizonte, MG</address>
+      <div class="mapa"><div class="ft"><iframe title="Mapa da Jacks Tattoo Studio" data-src="https://maps.google.com/maps?q=Rua%20Alvarenga%20Peixoto%20695%20Lourdes%20Belo%20Horizonte&z=16&output=embed" referrerpolicy="no-referrer"></iframe></div></div>
+      <a class="bt fio" href="https://www.google.com/maps/search/?api=1&query=Rua+Alvarenga+Peixoto+695+Lourdes+Belo+Horizonte" target="_blank" rel="noopener">Abrir no mapa</a>
+    </div>
+    <div class="perg" data-rv>
+      <details open><summary>Como reservo um flash?</summary><p>Toque no desenho, depois em "Quero este". O código dele entra no pedido e você manda pelo Direct.</p></details>
+      <details><summary>Outra pessoa pode ter o mesmo flash?</summary><p>Não. Cada desenho é tatuado uma vez só.</p></details>
+      <details><summary>Posso levar a minha própria ideia?</summary><p>Pode. Conte o personagem, a cena ou a palavra no pedido e mande as referências na conversa.</p></details>
+      <details><summary>Só faz anime?</summary><p>Não. Também faz lettering, games e cartoon. Veja os filtros em Trabalhos.</p></details>
+      <details><summary>Como sei o valor?</summary><p>Depende do tamanho, do local e do detalhe. Ele responde o pedido com o orçamento.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="pe">
+  <div class="lg"><img src="assets/img/logo-hero.webp?v=1" alt="Nevekink" width="1662" height="530"></div>
+  <div class="links"><a href="https://www.instagram.com/nevekink/" target="_blank" rel="noopener">Instagram @nevekink</a><a href="https://www.instagram.com/jacks.tattoo.studio/" target="_blank" rel="noopener">Jacks Tattoo Studio</a></div>
+  <p class="sig">Site por <a href="https://lrgz.com.br" target="_blank" rel="noopener">L R G Z</a></p>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Peça ampliada" hidden>
+  <button class="lb-x" id="lbX">Fechar</button>
+  <div class="lb-m" id="lbM"><button class="lb-seta a" id="lbA" aria-label="Anterior">&larr;</button><div class="lb-q"><img id="lbI" alt="" draggable="false"></div><button class="lb-seta b" id="lbB" aria-label="Próxima">&rarr;</button></div>
+  <div class="lb-t"><h3 id="lbT"></h3><small id="lbN"></small><q id="lbQ"></q><button class="bt" id="lbO">Quero uma assim</button></div>
+</div>
+
+<script>window.NK={{JSON}};</script>
+<script src="assets/js/hero.js?v={{V}}"></script>
+<script src="assets/js/site.js?v={{V}}"></script>
+</body>
+</html>
